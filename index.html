@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Preetham & Shrilakshmi - Wedding Invitation</title>
+
+  <!-- SEO Meta Tags -->
+  <meta name="description"
+    content="Wedding invitation of Preetham Nayak and Shrilakshmi Shenoy. Join us to celebrate our love and union on Sunday, August 30, 2026 at Pakala Convention Hall, Kedinje.">
+  <meta name="keywords"
+    content="Preetham Nayak, Shrilakshmi Shenoy, Wedding, Hindu Wedding, Invitation, Kedinje, Pakala Convention Hall, Udupi">
+  <meta name="author" content="Preetham & Shrilakshmi">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Preetham & Shrilakshmi - Wedding Invitation">
+  <meta property="og:description"
+    content="We invite you to celebrate our special day with us. Join us on Sunday, August 30, 2026.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cinzel:wght@400;500;600;700&family=Great+Vibes&family=Lora:ital,wght@0,400;0,500;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Style Sheets -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/sections.css">
+</head>
+
+<body class="bg-cream">
+
+  <!-- 1. Preloader Overlay / Cover Screen -->
+  <div id="preloader-overlay" class="preloader">
+    <div class="preloader-content">
+      <div class="preloader-mandala anim-spin"></div>
+      <p class="preloader-greeting">The Wedding Invitation of</p>
+      <h1 class="preloader-names">Preetham & Shrilakshmi</h1>
+      <button id="reveal-invitation-btn" class="preloader-button">Reveal Invitation</button>
+    </div>
+  </div>
+
+  <!-- 2. Floating Petals Canvas -->
+  <canvas id="petals-canvas"></canvas>
+
+  <!-- 3. Floating Music Control Widget -->
+  <div class="audio-widget">
+    <button id="audio-toggle-btn" class="audio-btn" aria-label="Play Music">
+      <svg viewBox="0 0 24 24">
+        <polygon points="11,5 6,9 2,9 2,15 6,15 11,19" />
+        <line x1="22" y1="9" x2="16" y2="15" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+        <line x1="16" y1="9" x2="22" y2="15" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+      </svg>
+    </button>
+  </div>
+
+  <!-- 4. Hero Section -->
+  <header class="hero" id="home">
+    <div class="hero-content">
+      <p class="hero-welcome reveal-fade">|| श्री गणेशाय नमः ||</p>
+      <div class="ornament-divider reveal">
+        <span class="ornament-symbol">◆</span>
+      </div>
+      <h1 class="hero-title reveal">Preetham <br>&amp;<br> Shrilakshmi</h1>
+
+      <div class="hero-shloka reveal">
+        मङ्गलम् भगवान विष्णुः, मङ्गलम् गरुडध्वजः।<br>
+        मङ्गलम् पुण्डरीकाक्षः, मङ्गलाय तनो हरिः॥
+      </div>
+
+      <p class="hero-date reveal">Sunday, August 30, 2026</p>
+
+      <a href="#couple" class="scroll-indicator reveal-fade">
+        Scroll
+        <svg viewBox="0 0 24 24" class="anim-bounce">
+          <path d="M7.41,8.58L12,13.17L16.59,8.58L18,10L12,16L6,10L7.41,8.58Z" />
+        </svg>
+      </a>
+    </div>
+  </header>
+
+  <!-- 5. Couple Section -->
+  <section id="couple" class="bg-pattern">
+    <div class="container">
+      <div class="title-section reveal">
+        <span class="subtitle">Introducing</span>
+        <h2>The Couple</h2>
+      </div>
+
+      <div class="couple-grid">
+        <!-- Groom Card -->
+        <div class="couple-card card-premium reveal-left">
+          <div class="couple-img-wrapper">
+            <!-- Reuse generated portrait cropped to groom -->
+            <img src="assets/images/couple-portrait.png" alt="Preetham Nayak">
+          </div>
+          <h3>Preetham Nayak</h3>
+          <span class="couple-role">Groom</span>
+          <div class="ornament-divider reverse"><span class="ornament-symbol">◆</span></div>
+          <p class="couple-bio text-center">
+            Son of Smt. Mangala &amp; Late K.S. Jagadish Nayak, Kaup<br><br>
+            <span class="couple-details"
+              style="display: block; font-family: var(--font-alt); font-size: 0.9rem; color: var(--color-gold-dark); margin-bottom: 15px; font-weight: 500; line-height: 1.6;">
+              👨‍💼 Consultant Engineer, Zilla Panchayat, Udupi<br>
+              M.Tech (Structural Engineering), MIT Manipal
+            </span>
+            A thoughtful professional with a passion for engineering and a heart rooted in family values.
+          </p>
+        </div>
+
+        <div class="couple-divider-vertical"></div>
+
+        <!-- Bride Card -->
+        <div class="couple-card card-premium reveal-right">
+          <div class="couple-img-wrapper">
+            <!-- Reuse generated portrait cropped to bride -->
+            <img src="assets/images/couple-portrait.png" alt="Shrilakshmi Shenoy" style="object-position: right;">
+          </div>
+          <h3>Shrilakshmi Shenoy</h3>
+          <span class="couple-role">Bride</span>
+          <div class="ornament-divider reverse"><span class="ornament-symbol">◆</span></div>
+          <p class="couple-bio text-center">
+            Daughter of Smt. Manjula &amp; Sri Umesh Shenoy, Kedinje.<br><br>
+            <span class="couple-details"
+              style="display: block; font-family: var(--font-alt); font-size: 0.9rem; color: var(--color-gold-dark); margin-bottom: 15px; font-weight: 500; line-height: 1.6;">
+              👰 Software Engineer, Mangalore<br>
+              B.E. (Information Science &amp; Engineering)
+            </span>
+            A passionate software engineer with a curious mind and strong family values.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Countdown Timer Section -->
+  <section class="bg-cream-alt" id="countdown">
+    <div class="container">
+      <div class="title-section reveal">
+        <span class="subtitle">Counting Down to</span>
+        <h2>The Big Day</h2>
+      </div>
+
+      <div class="countdown-box reveal-scale">
+        <div class="countdown-item">
+          <span id="countdown-days" class="countdown-val">00</span>
+          <span class="countdown-lbl">Days</span>
+        </div>
+        <div class="countdown-item">
+          <span id="countdown-hours" class="countdown-val">00</span>
+          <span class="countdown-lbl">Hours</span>
+        </div>
+        <div class="countdown-item">
+          <span id="countdown-minutes" class="countdown-val">00</span>
+          <span class="countdown-lbl">Mins</span>
+        </div>
+        <div class="countdown-item">
+          <span id="countdown-seconds" class="countdown-val">00</span>
+          <span class="countdown-lbl">Secs</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Wedding Details Section -->
+  <section id="details" class="bg-pattern">
+    <div class="container">
+      <div class="title-section reveal">
+        <span class="subtitle">When &amp; Where</span>
+        <h2>The Wedding Ceremony</h2>
+      </div>
+
+      <div class="wedding-layout">
+        <!-- Schedule / Details -->
+        <div class="wedding-info-card card-premium reveal-left">
+          <h3>Celebration Program</h3>
+          <div class="ornament-divider reverse"><span class="ornament-symbol">◆</span></div>
+          <p class="text-center">Please join us as we complete our vows on Sunday, August 30, 2026.</p>
+
+          <ul class="wedding-program-list">
+            <li class="wedding-program-item">
+              <span class="program-time">09:00 AM</span>
+              <div class="program-desc">
+                <h4>Baraat Agaman</h4>
+                <p>Welcome procession of the groom and family with traditional music and dance.</p>
+              </div>
+            </li>
+            <li class="wedding-program-item">
+              <span class="program-time">11:15 AM</span>
+              <div class="program-desc">
+                <h4>Muhurtham &amp; Kanyadaan (Thula Lagnam)</h4>
+                <p>The auspicious wedding ceremony rituals followed by Mangal Pheras.</p>
+              </div>
+            </li>
+            <li class="wedding-program-item">
+              <span class="program-time">12:30 PM</span>
+              <div class="program-desc">
+                <h4>Traditional Feast</h4>
+                <p>Enjoy a delicious, traditional festive lunch with the newlyweds and families.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Venue Card -->
+        <div class="venue-card card-premium reveal-right">
+          <img src="assets/images/wedding.png" alt="Wedding Venue Decoration" class="venue-illustration">
+          <h3 class="venue-title">Pakala Convention Hall</h3>
+          <p class="venue-address">
+            Kedinje, Karkala Taluk,<br>
+            Udupi District, Karnataka - 574110
+          </p>
+          <a href="https://maps.google.com/?q=Pakala+Hall+and+Deluxe+Rooms+Kedinje" target="_blank" class="btn-gold">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12,11.5A2.5,2.5 0 0,1 9.5,9A2.5,2.5 0 0,1 12,6.5A2.5,2.5 0 0,1 14.5,9A2.5,2.5 0 0,1 12,11.5M12,2A7,7 0 0,0 5,9C5,14.25 12,22 12,22C12,22 19,14.25 19,9A7,7 0 0,0 12,2Z" />
+            </svg>
+            Google Maps Location
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Gallery Section -->
+  <section id="gallery" class="bg-cream-alt">
+    <div class="container">
+      <div class="title-section reveal">
+        <span class="subtitle">Moments in Time</span>
+        <h2>Photo Gallery</h2>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item reveal-scale" data-src="assets/images/gallery-mandap.png">
+          <img src="assets/images/gallery-mandap.png" alt="Mandap Setup Decor">
+          <div class="gallery-overlay">
+            <span class="gallery-icon">🔍</span>
+          </div>
+        </div>
+        <div class="gallery-item reveal-scale delay-100" data-src="assets/images/couple-portrait.png">
+          <img src="assets/images/couple-portrait.png" alt="Preetham &amp; Shrilakshmi Portrait">
+          <div class="gallery-overlay">
+            <span class="gallery-icon">🔍</span>
+          </div>
+        </div>
+        <div class="gallery-item reveal-scale delay-200" data-src="assets/images/gallery-ritual.png">
+          <img src="assets/images/gallery-ritual.png" alt="Traditional Wedding Ritual">
+          <div class="gallery-overlay">
+            <span class="gallery-icon">🔍</span>
+          </div>
+        </div>
+        <div class="gallery-item reveal-scale delay-300" data-src="assets/images/gallery-decor.png">
+          <img src="assets/images/gallery-decor.png" alt="Oil Lamp Detail Decor">
+          <div class="gallery-overlay">
+            <span class="gallery-icon">🔍</span>
+          </div>
+        </div>
+        <div class="gallery-item reveal-scale delay-400" data-src="assets/images/wedding.png">
+          <img src="assets/images/wedding.png" alt="Hasta Milap Ritual Close-up">
+          <div class="gallery-overlay">
+            <span class="gallery-icon">🔍</span>
+          </div>
+        </div>
+        <div class="gallery-item reveal-scale delay-500" data-src="assets/images/hero-bg.png">
+          <img src="assets/images/hero-bg.png" alt="Invitation Floral Background">
+          <div class="gallery-overlay">
+            <span class="gallery-icon">🔍</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal -->
+  <div id="gallery-lightbox" class="lightbox">
+    <button id="lightbox-close" class="lightbox-close">&times;</button>
+    <img id="lightbox-img" class="lightbox-content" src="" alt="Zoomed view">
+  </div>
+
+  <!-- 9. RSVP Form Section -->
+  <section id="rsvp" class="bg-pattern">
+    <div class="container">
+      <div class="title-section reveal">
+        <span class="subtitle">Join Our Celebration</span>
+        <h2>RSVP</h2>
+      </div>
+
+      <div class="rsvp-container">
+        <div class="card-premium reveal">
+          <p class="rsvp-text">Please grace us with your presence and blessings. Kindly RSVP by August 15, 2026 to
+            help us plan details accordingly.</p>
+
+          <form id="rsvp-form">
+            <!-- Full Name -->
+            <div class="form-group">
+              <input type="text" id="rsvp-name" class="form-control" placeholder=" " required>
+              <label for="rsvp-name" class="form-label">Full Name</label>
+            </div>
+
+            <!-- Email Address -->
+            <div class="form-group">
+              <input type="email" id="rsvp-email" class="form-control" placeholder=" " required>
+              <label for="rsvp-email" class="form-label">Email Address</label>
+            </div>
+
+            <!-- Attendance Choice -->
+            <div class="form-group">
+              <span class="form-label"
+                style="position: static; font-weight: 600; display: block; margin-bottom: 8px;">Will you attend?</span>
+              <div class="radio-group">
+                <label class="radio-label">
+                  <input type="radio" name="attendance" value="yes" class="radio-input" checked>
+                  Yes, with pleasure
+                </label>
+                <label class="radio-label">
+                  <input type="radio" name="attendance" value="no" class="radio-input">
+                  No, regretfully cannot
+                </label>
+              </div>
+            </div>
+
+            <!-- Number of Guests -->
+            <div class="form-group">
+              <select id="rsvp-guests" class="form-control form-select" required>
+                <option value="1">1 Guest</option>
+                <option value="2">2 Guests</option>
+                <option value="3">3 Guests</option>
+                <option value="4">4 Guests</option>
+                <option value="5+">5+ Guests</option>
+              </select>
+              <label for="rsvp-guests" class="form-label">Number of Guests</label>
+            </div>
+
+            <!-- Dietary Preference -->
+            <div class="form-group">
+              <select id="rsvp-diet" class="form-control form-select" required>
+                <option value="vegetarian">Pure Vegetarian (Traditional)</option>
+                <option value="regular">Regular</option>
+                <option value="vegan">Vegan / Other</option>
+              </select>
+              <label for="rsvp-diet" class="form-label">Dietary Preference</label>
+            </div>
+
+            <!-- Blessing Message -->
+            <div class="form-group">
+              <textarea id="rsvp-message" class="form-control" rows="4" placeholder=" "
+                style="resize: none;"></textarea>
+              <label for="rsvp-message" class="form-label">Send your wishes &amp; blessings</label>
+            </div>
+
+            <div class="submit-btn-wrapper text-center">
+              <button type="submit" class="btn-gold">Send Blessings</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Success Toast Alert -->
+  <div id="rsvp-success-toast" class="rsvp-toast">
+    <svg viewBox="0 0 24 24">
+      <path
+        d="M12,2A10,10 0 0,1 22,12A10,10 0 0,1 12,22A10,10 0 0,1 2,12A10,10 0 0,1 12,2M12,4A8,8 0 0,0 4,12A8,8 0 0,0 12,20A8,8 0 0,0 20,12A8,8 0 0,0 12,4M11,16.5L6.5,12L7.91,10.59L11,13.67L16.09,8.58L17.5,10L11,16.5Z" />
+    </svg>
+    Thank you! Your blessings have been received.
+  </div>
+
+  <!-- 10. Footer Section -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-hashtag">#PreethamWedsShrilakshmi</p>
+      <h2 class="footer-greeting">We await your presence!</h2>
+      <div class="ornament-divider"><span class="ornament-symbol">◆</span></div>
+      <p class="footer-copy">&copy; 2026 Preetham &amp; Shrilakshmi. Crafted with love.</p>
+    </div>
+  </footer>
+
+  <!-- Javascript Modules -->
+  <script src="js/audio.js"></script>
+  <script src="js/petals.js"></script>
+  <script src="js/countdown.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

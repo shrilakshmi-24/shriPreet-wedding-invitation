@@ -1,0 +1,52 @@
+/* css/variables.css */
+:root {
+  /* Color Palette */
+  --color-cream-light: #FDFBF7;
+  --color-cream-medium: #F5EFEB;
+  --color-cream-dark: #EADFD7;
+  
+  --color-maroon-primary: #800020;
+  --color-maroon-dark: #4E0010;
+  --color-maroon-light: #A52A2A;
+  --color-maroon-trans: rgba(128, 0, 32, 0.08);
+  
+  --color-gold-primary: #D4AF37;
+  --color-gold-dark: #AA7C11;
+  --color-gold-light: #F3E5AB;
+  --color-gold-cream: #FDF9EC;
+  --color-gold-gradient: linear-gradient(135deg, #BF953F 0%, #FCF6BA 25%, #B38728 50%, #FBF5B7 75%, #AA771C 100%);
+  --color-gold-gradient-hover: linear-gradient(135deg, #AA771C 0%, #FBF5B7 25%, #B38728 50%, #FCF6BA 75%, #BF953F 100%);
+  
+  --color-text-dark: #2D2621;
+  --color-text-muted: #6C5F56;
+  --color-white: #FFFFFF;
+  
+  /* Glassmorphism overlays */
+  --bg-glass: rgba(255, 255, 255, 0.75);
+  --bg-glass-dark: rgba(78, 0, 16, 0.85);
+  --border-glass: rgba(212, 175, 55, 0.25);
+  --shadow-glass: 0 8px 32px 0 rgba(128, 0, 32, 0.06);
+
+  /* Fonts */
+  --font-heading: 'Cinzel', serif;
+  --font-decorative: 'Cinzel Decorative', serif;
+  --font-script: 'Great Vibes', cursive;
+  --font-body: 'Lora', serif;
+  --font-alt: 'Montserrat', sans-serif;
+
+  /* Shadows */
+  --shadow-subtle: 0 4px 20px rgba(0, 0, 0, 0.04);
+  --shadow-medium: 0 10px 30px rgba(128, 0, 32, 0.08);
+  --shadow-gold: 0 0 15px rgba(212, 175, 55, 0.3);
+
+  /* Border Radius */
+  --radius-sm: 4px;
+  --radius-md: 12px;
+  --radius-lg: 24px;
+  --radius-round: 50%;
+
+  /* Transitions */
+  --transition-fast: all 0.2s cubic-bezier(0.25, 0.8, 0.25, 1);
+  --transition-normal: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+  --transition-slow: all 0.8s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
